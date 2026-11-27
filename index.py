@@ -5,5 +5,17 @@ def limpa_tela():
 def main():
     print("Sistema Inicializado com sucesso... ")
 
+    produto = {
+        "codigo":"120",
+        "nome": "Tenis preto",
+        "preco": "1.90",
+        "quantidade": "10",
+        "categoria": "Calçados"
+    }
+    print(produto["codigo"])
+    print(produto["nome"])
+    print(produto["preco"])
+    print(produto["quantidade"])
+    print(produto["categoria"])
 limpa_tela()
 main()
